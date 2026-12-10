@@ -402,6 +402,7 @@ p {
 
 .delivery__ {
     background-color: var(--neutral-color);
+    display: none;
 }
 
 .delivery__container {
@@ -453,6 +454,9 @@ p {
 
 /* FOLLOW */
 
+.follow__ {
+    display: none;
+}
 
 .follow__container {
     display: flex;
