@@ -608,7 +608,7 @@ p {
     }
 
     .presentation__text p {
-        max-width: 320px;
+        width: 320px;
     }
 
     .presentation__button-container {
