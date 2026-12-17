@@ -607,6 +607,10 @@ p {
         margin: 0;
     }
 
+    .presentation__text p {
+        max-width: 400px;
+    }
+
     .presentation__button-container {
         margin: 10px;
         gap: 15px;
