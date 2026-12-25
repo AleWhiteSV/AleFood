@@ -1012,7 +1012,7 @@ p {
     }
 
     .fcard2 {
-        height: 560px;
+        height: fit-content;
     }
 
     .reviews__ {
