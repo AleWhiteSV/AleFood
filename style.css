@@ -359,11 +359,12 @@ p {
 .loved-food__card-img-container{
     position: absolute;
     top: -110px;
-    left: 40px;
+    left: 38px;
 }
 
 .lfcic2 {
     top: -120px;
+    left: 32px
 }
 
 .loved-food__card-img {
