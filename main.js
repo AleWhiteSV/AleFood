@@ -10,6 +10,7 @@ abrir.addEventListener("click", () => {
 navLinks.forEach(link => {
     link.addEventListener("click", () => {
         nav.classList.remove("active");
+        document.body.classList.remove("no-scroll");
     });
 });
 
