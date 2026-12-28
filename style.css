@@ -888,6 +888,10 @@ p {
         padding: 20px;
     }
 
+    .no-scroll {
+        overflow: hidden;
+    }
+
     .header__shop-button {
         position: absolute;
         top: 30px;
