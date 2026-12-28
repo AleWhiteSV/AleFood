@@ -39,7 +39,7 @@ button {
     -webkit-tap-highlight-color: transparent;
 }
 
-img, i, span {
+img, i, span, a {
     user-select: none;
     -webkit-tap-highlight-color: transparent;
 }
