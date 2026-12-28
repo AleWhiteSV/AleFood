@@ -36,10 +36,12 @@ h2 {
 button {
     cursor: pointer;
     user-select: none;
+    -webkit-tap-highlight-color: transparent;
 }
 
 img, i {
     user-select: none;
+    -webkit-tap-highlight-color: transparent;
 }
 
 p {
